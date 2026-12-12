@@ -454,3 +454,15 @@
 /schoorsteenrenovatie/ /diensten/schoorsteenrenovatie/ 301
 /noklekkage /lekkages/noklekkage/ 301
 /noklekkage/ /lekkages/noklekkage/ 301
+
+# Verified replacements for legacy information pages
+/blog /kennisbank/ 301
+/blog/ /kennisbank/ 301
+/loodafwerkingen /diensten/diensten-loodafwerkingen/ 301
+/loodafwerkingen/ /diensten/diensten-loodafwerkingen/ 301
+/plat-dak /kennisbank/12-plat-dak/ 301
+/plat-dak/ /kennisbank/12-plat-dak/ 301
+/blog/oude-dakreparaties-als-oorzaak-van-nieuwe-dakproblemen /kennisbank/21-terugkerende-lekkages/oude-dakreparaties-als-oorzaak-van-nieuwe-lekkages/ 301
+/blog/oude-dakreparaties-als-oorzaak-van-nieuwe-dakproblemen/ /kennisbank/21-terugkerende-lekkages/oude-dakreparaties-als-oorzaak-van-nieuwe-lekkages/ 301
+/blog/wat-wordt-gecontroleerd-tijdens-een-dakinspectie /kennisbank/01-dakonderhoud-en-inspectie/dakinspectie-wat-wordt-er-gecontroleerd-en-wat-zegt-dat-echt/ 301
+/blog/wat-wordt-gecontroleerd-tijdens-een-dakinspectie/ /kennisbank/01-dakonderhoud-en-inspectie/dakinspectie-wat-wordt-er-gecontroleerd-en-wat-zegt-dat-echt/ 301
