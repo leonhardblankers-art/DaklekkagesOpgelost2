@@ -1,12 +1,12 @@
-export default async function handler(request, response) {
+export default async function handler(request, response, env = process.env) {
   if (request.method !== 'POST') {
     response.setHeader('Allow', 'POST');
     return response.status(405).json({ error: 'Method not allowed' });
   }
 
-  const apiKey = process.env.RESEND_API_KEY;
-  const to = process.env.CONTACT_TO_EMAIL || 'info@daklekkagesopgelost.nl';
-  const from = process.env.CONTACT_FROM_EMAIL || 'Daklekkages Opgelost <info@daklekkagesopgelost.nl>';
+  const apiKey = env.RESEND_API_KEY;
+  const to = env.CONTACT_TO_EMAIL || 'info@daklekkagesopgelost.nl';
+  const from = env.CONTACT_FROM_EMAIL || 'Daklekkages Opgelost <info@daklekkagesopgelost.nl>';
 
   if (!apiKey) {
     return response.status(503).json({ error: 'Contact form mail service is not configured' });
