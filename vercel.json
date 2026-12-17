@@ -78,6 +78,61 @@
       "permanent": true
     },
     {
+      "source": "/daklekkage",
+      "destination": "/lekkages/daklekkage/",
+      "permanent": true
+    },
+    {
+      "source": "/dakinspectie",
+      "destination": "/diensten/gratis-dakinspectie/",
+      "permanent": true
+    },
+    {
+      "source": "/lekkage-opsporen",
+      "destination": "/lekkages/lekkage-opsporen/",
+      "permanent": true
+    },
+    {
+      "source": "/spoedreparatie",
+      "destination": "/diensten/spoedreparatie/",
+      "permanent": true
+    },
+    {
+      "source": "/noodreparatie",
+      "destination": "/diensten/noodreparatie/",
+      "permanent": true
+    },
+    {
+      "source": "/schoorsteenlekkage",
+      "destination": "/lekkages/schoorsteenlekkage/",
+      "permanent": true
+    },
+    {
+      "source": "/noklekkage",
+      "destination": "/lekkages/noklekkage/",
+      "permanent": true
+    },
+    {
+      "source": "/rapportage-dakinspectie",
+      "destination": "/diensten/rapportage-dakinspectie/",
+      "permanent": true
+    },
+    {
+      "source": "/dakrenovatie",
+      "destination": "/diensten/dakrenovatie/",
+      "permanent": true
+    },
+    {
+      "source": "/dak-isoleren",
+      "destination": "/diensten/dak-isoleren/",
+      "permanent": true
+    },
+    {
+      "source": "/daklood-/-loodslabben-lekkkage",
+      "destination": "/lekkages/loodslabben-lekkage/",
+      "permanent": true
+    },
+    {
       "source": "/dakkapel",
       "destination": "/diensten/dakkapel-renoveren/",
       "permanent": true
